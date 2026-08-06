@@ -1,127 +1,133 @@
+<div align="center">
 
-<h3 align="center">
-<a>📋 Languages</a>
-</h3>
+# Hey, I'm ZdradaKali 👋
 
-<p align="center">
-  <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E"/>
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white"/>
-</p>
+### I make small tools for problems that annoy me enough.
 
-<h3 align="center">
-<a>🎓 Learning Languages</a>
-</h3>
+Part-time programmer, full-time tinkerer.  
+I work on community tools, Windows scripts, web projects and the occasional questionable idea.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/HTML-f16529?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS-2965f1?style=for-the-badge&logo=css3&logoColor=white"/>
-</p>
+[![Steam](https://img.shields.io/badge/Steam-Yani%20Neco-171A21?style=flat-square&logo=steam&logoColor=white)](https://steamcommunity.com/id/0peraGX/)
+![Discord](https://img.shields.io/badge/Discord-hess__ch-5865F2?style=flat-square&logo=discord&logoColor=white)
+[![Website](https://img.shields.io/badge/Website-zdradaka.li-111111?style=flat-square&logo=googlechrome&logoColor=white)](https://www.zdradaka.li)
 
-<h3 align="center">
-<a>🔨 Web Tools</a>
-</h3>
+`ZdradaKali` on GitHub · `Yani Neco` on Steam · `hess_ch` on Discord  
+Three names. Same person, unfortunately.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Wordpress-21759b?style=for-the-badge&logo=wordpress&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MAMP-257caf?style=for-the-badge&logo=mamp&logoColor=white"/>
-</p>
+</div>
 
+---
 
-<h3 align="center">
-<a>👩‍💻 IDE</a>
-</h3>
-<p align="center">
-  <img src="https://img.shields.io/badge/Notepad++-90E59A.svg?style=for-the-badge&logo=notepad%2B%2B&logoColor=black"/>
-  <img src="https://img.shields.io/badge/sublime_text-%23575757.svg?&style=for-the-badge&logo=sublime-text&logoColor=important"/>
-  <img src="https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white"/></br>
-  <img src="https://img.shields.io/badge/IntelliJ%20IDEA-9c9c9c?style=for-the-badge&logo=intellij%20idea&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Adobe%20Dreamweaver-430134?style=for-the-badge&logo=Adobe%20Dreamweaver"/>
-</p>
+## Current side quest
 
-<h3 align="center">
-<a>🖍 Design</a>
-</h3>
-<p align="center">
-  <img src="https://img.shields.io/badge/Adobe%20after%20affects-CF96FD?style=for-the-badge&logo=Adobe%20after%20effects&logoColor=393665"/>
-  <img src="https://img.shields.io/badge/Adobe%20Photoshop-31A8FF?style=for-the-badge&logo=Adobe%20Photoshop&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white"/></br>
-  <img src="https://img.shields.io/badge/Adobe%20XD-470137?style=for-the-badge&logo=Adobe%20XD&logoColor=#FF61F6"/>
-  <img src="https://img.shields.io/badge/Canva-%2300C4CC.svg?&style=for-the-badge&logo=Canva&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
-</p>
+### [Palworld UE4SS Workshop Helper](https://github.com/ZdradaKali/Palworld-UE4SS-Workshop-Helper)
 
-<h3 align="center">
-<a>🧰 My workspace</a>
-</h3>
-<h4 align="center">
-<a>🖥️ Desktop</a>
-</h4>
-<p align="center">
-  <img src="https://img.shields.io/badge/ROG-Windows%2011%20Pro-%23FF0029.svg?&style=for-the-badge&logo=republic%20of%20gamers&logoColor=white"/>
-  <img src="https://img.shields.io/badge/amd-ryzen%209%209950X3D-%23f05902.svg?&style=for-the-badge&logo=amd&logoColor=white"/></br>
-  <img src="https://img.shields.io/badge/corsair-dominator%20titanium%20DDR5%2064GB-%23e8e40e.svg?&style=for-the-badge&logo=corsair&logoColor=white)"/>
-  <img src="https://img.shields.io/badge/NVIDIA-RTX%205090%20Asus%20Astral%20LC-76B900?style=for-the-badge&logo=nvidia&logoColor=white"/>
-</p>
-<h4 align="center">
-<a>💻 Laptop</a>
-</h4>
-<p align="center">
-  <img src="https://img.shields.io/badge/Fedora-Bazzite%20-%234934BF.svg?&style=for-the-badge&logo=fedora&logoColor=white"/>
-  <img src="https://img.shields.io/badge/intel-core%20i7%2013700H-%230071C5.svg?&style=for-the-badge&logo=intel&logoColor=white"/>
-  <img src="https://img.shields.io/badge/RAM-32GB-%230071C5.svg?&style=for-the-badge&logoColor=white"/></br>
-  <img src="https://img.shields.io/badge/NVIDIA-RTX 4060 MaxQ-76B900?style=for-the-badge&logo=nvidia&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Android-Samsung%20Galaxy%20S25%20Ultra-3DDC84?style=for-the-badge&logo=android&logoColor=white"/>
-</p>
+Two standalone Windows helpers for using an Experimental UE4SS build while keeping Palworld Workshop dependency detection intact.
+
+- Client and co-op setup, repair and crash diagnosis
+- Windows dedicated-server setup and mod synchronization
+- Workshop-resync recovery and activation checks
+- Readable source, previews, confirmations and backups
+
+[![Latest release](https://img.shields.io/github/v/release/ZdradaKali/Palworld-UE4SS-Workshop-Helper?style=flat-square&label=Latest%20release)](https://github.com/ZdradaKali/Palworld-UE4SS-Workshop-Helper/releases/latest)
+[![Windows](https://img.shields.io/badge/Windows-only-0078D6?style=flat-square&logo=windows11&logoColor=white)](https://github.com/ZdradaKali/Palworld-UE4SS-Workshop-Helper)
+[![PowerShell](https://img.shields.io/badge/PowerShell-inside-5391FE?style=flat-square&logo=powershell&logoColor=white)](https://github.com/ZdradaKali/Palworld-UE4SS-Workshop-Helper)
+
+---
+
+## Things I use
+
+### Code and scripting
+
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
+![Windows CMD](https://img.shields.io/badge/Windows%20CMD-101010?style=flat-square&logo=windows-terminal&logoColor=white)
+
+### Currently learning
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white)
+
+### Editors and web tools
+
+![Visual Studio Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
+![Notepad++](https://img.shields.io/badge/Notepad++-90E59A?style=flat-square&logo=notepad%2B%2B&logoColor=black)
+![Sublime Text](https://img.shields.io/badge/Sublime%20Text-575757?style=flat-square&logo=sublime-text&logoColor=FF9800)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=flat-square&logo=intellij-idea&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
+
+### Creative tools
+
+![Adobe Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square&logo=adobe-photoshop&logoColor=white)
+![Adobe Premiere Pro](https://img.shields.io/badge/Premiere%20Pro-9999FF?style=flat-square&logo=adobe-premiere-pro&logoColor=white)
+![Adobe After Effects](https://img.shields.io/badge/After%20Effects-9999FF?style=flat-square&logo=adobe-after-effects&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white)
+
+---
 
 <details>
-<summary>
-💻 My known OS's
-</summary>
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white"/></br>
-  <img src="https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=ios&logoColor=white"/></br>
-  <img src="https://img.shields.io/badge/mac%20os-000000?style=for-the-badge&logo=apple&logoColor=white"/></br>
-  <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white"/></br>
-  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white"/></br>
-  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kali-linux&logoColor=white"/></br>
-  <img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white"/></br>
-  <img src="https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white"/>
+<summary><strong>🧰 My perfectly reasonable workspace</strong></summary>
+
+### Desktop
+
+| Part | Current setup |
+| --- | --- |
+| OS | Windows 11 Pro |
+| CPU | AMD Ryzen 9 9950X3D |
+| GPU | NVIDIA RTX 5090 ASUS ROG Astral LC |
+| Memory | Corsair Dominator Titanium DDR5 · 64 GB |
+
+### Laptop and mobile
+
+| Device | Current setup |
+| --- | --- |
+| Laptop OS | Bazzite / Fedora |
+| Laptop CPU | Intel Core i7-13700H |
+| Laptop GPU | NVIDIA RTX 4060 Max-Q |
+| Laptop memory | 32 GB |
+| Phone | Samsung Galaxy S25 Ultra |
+
 </details>
 
 <details>
-<summary>
-🎮 My games platforms
-</summary>
-<img src="https://img.shields.io/badge/Discord-Kali-5865F2?style=for-the-badge&logo=discord&logoColor=white"/></br>
-  <a href="https://steamcommunity.com/id/ZdradaKali/" ><img src="https://img.shields.io/badge/Steam-Richard%20La%20Ruina-000000?style=for-the-badge&logo=steam&logoColor=white"/></a></br>
-    <img src="https://img.shields.io/badge/Riot_Games-ZdradaKali%20(EUW)-D32936?style=for-the-badge&logo=riot-games&logoColor=white"/></br>
-  <img src="https://img.shields.io/badge/Battle.net-H4tsuneM1ku-000?style=for-the-badge&logo=battle.net&logoColor=148EFF"/></br>
-  <img src="https://img.shields.io/badge/Epic%20Games-ZdradaKali-313131?style=for-the-badge&logo=Epic%20Games&logoColor=white"/></br>
-  <img src="https://img.shields.io/badge/Origin-ZdradaKali-e95721?style=for-the-badge&logo=origin&logoColor=white"/></br>
-  <img src="https://img.shields.io/badge/Nintendo_Switch-SW%208535%205305%200515-E60012?style=for-the-badge&logo=nintendo-switch&logoColor=white"/></br>
-  <img src="https://img.shields.io/badge/PlayStation-Zdradamus-003791?style=for-the-badge&logo=playstation&logoColor=white"/></br>
-  <img src="https://img.shields.io/badge/Xbox-ZdradaKali-107C10?style=for-the-badge&logo=xbox&logoColor=white"/>
+<summary><strong>💻 Operating systems I've used</strong></summary>
+
+<br>
+
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows11&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+![iOS](https://img.shields.io/badge/iOS-000000?style=flat-square&logo=ios&logoColor=white)
+![macOS](https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
+![Debian](https://img.shields.io/badge/Debian-A81D33?style=flat-square&logo=debian&logoColor=white)
+![Arch Linux](https://img.shields.io/badge/Arch%20Linux-1793D1?style=flat-square&logo=arch-linux&logoColor=white)
+![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?style=flat-square&logo=kali-linux&logoColor=white)
+![Fedora](https://img.shields.io/badge/Fedora-51A2DA?style=flat-square&logo=fedora&logoColor=white)
+
 </details>
+
+<details>
+<summary><strong>🎮 Gaming handles</strong></summary>
+
+| Platform | Name |
+| --- | --- |
+| Discord | `hess_ch` |
+| [Steam](https://steamcommunity.com/id/0peraGX/) | `Yani Neco` |
+| Riot Games | `ZdradaKali` · EUW |
+| Battle.net | `H4tsuneM1ku` |
+| Epic Games | `ZdradaKali` |
+| Nintendo Switch | `SW-8535-5305-0015` |
+| PlayStation | `Zdradamus` |
+| Xbox | `ZdradaKali` |
+
+</details>
+
+---
 
 <p align="right">
-<a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" target="_blank"><img src="https://img.shields.io/badge/Click%20here%20at%20your%20own%20risks-000000?style=for-the-badge&logo=facepunch&logoColor=white"/></a>
+  <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ">
+    <img alt="Click here at your own risk" src="https://img.shields.io/badge/Click%20here%20at%20your%20own%20risk-000000?style=for-the-badge&logo=facepunch&logoColor=white">
+  </a>
 </p>
-
-<!--
-**H4tsuneM1ku/H4tsuneM1ku** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
-<!-- <p align="center">
-<a href="https://www.linkedin.com/in/alexandresanlim/" rel="nofollow">
-  <img src="https://camo.githubusercontent.com/a493f6833f99fb3c85788d6d9305e6b7a42b838e5ee5d138fd9a8214a7e77472/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f6c696e6b6564696e2d2532333030373742352e7376673f267374796c653d666f722d7468652d6261646765266c6f676f3d6c696e6b6564696e266c6f676f436f6c6f723d7768697465" data-canonical-src="https://img.shields.io/badge/linkedin-%230077B5.svg?&amp;style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" style="max-width: 100%;"></a>
-</p> -->
