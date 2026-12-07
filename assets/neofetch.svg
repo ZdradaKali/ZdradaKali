@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="470" viewBox="0 0 880 470" role="img" aria-label="ZdradaKali setup, neofetch style">
+  <defs>
+    <linearGradient id="logo" gradientUnits="userSpaceOnUse" x1="44" y1="104" x2="214" y2="202">
+      <stop offset="0%" stop-color="#A98BFF"/>
+      <stop offset="100%" stop-color="#F0A30A"/>
+    </linearGradient>
+    <clipPath id="typing">
+      <rect x="0" y="52" height="30" width="190">
+        <animate attributeName="width" dur="1.4s" begin="0.3s" fill="freeze" calcMode="discrete"
+                 values="190;199;208;217;226;235;244;253;262;880" keyTimes="0;0.11;0.22;0.33;0.44;0.55;0.66;0.77;0.88;1"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <style>
+    text { font-family: 'Cascadia Code', 'Fira Code', Consolas, 'DejaVu Sans Mono', monospace; font-size: 15px; }
+    .prompt { fill: #3FB950; }
+    .cmd { fill: #E6EDF3; }
+    .k { fill: #F0A30A; font-weight: 700; }
+    .v { fill: #C9D1D9; }
+    .t { fill: #A98BFF; font-weight: 700; }
+    .dim { fill: #6E7681; }
+    .art { fill: url(#logo); font-weight: 700; font-size: 16px; }
+    .l { opacity: 0; animation: show 0.25s ease-out forwards; }
+    @keyframes show { from { opacity: 0; transform: translateX(-6px); } to { opacity: 1; transform: translateX(0); } }
+    .cursor { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    .d1 { animation-delay: 1.9s; } .d2 { animation-delay: 2.05s; } .d3 { animation-delay: 2.2s; }
+    .d4 { animation-delay: 2.35s; } .d5 { animation-delay: 2.5s; } .d6 { animation-delay: 2.65s; }
+    .d7 { animation-delay: 2.8s; } .d8 { animation-delay: 2.95s; } .d9 { animation-delay: 3.1s; }
+    .d10 { animation-delay: 3.25s; } .d11 { animation-delay: 3.4s; } .d12 { animation-delay: 3.55s; }
+    .d13 { animation-delay: 3.75s; } .d14 { animation-delay: 4s; }
+  </style>
+
+  <!-- window -->
+  <rect x="0.5" y="0.5" width="879" height="469" rx="12" fill="#0D1117" stroke="#30363D"/>
+  <path d="M0.5 36 V12.5 A12 12 0 0 1 12.5 0.5 H867.5 A12 12 0 0 1 879.5 12.5 V36 Z" fill="#161B22"/>
+  <line x1="0.5" y1="36" x2="879.5" y2="36" stroke="#30363D"/>
+  <circle cx="22" cy="18" r="6" fill="#FF5F57"/>
+  <circle cx="42" cy="18" r="6" fill="#FEBC2E"/>
+  <circle cx="62" cy="18" r="6" fill="#28C840"/>
+  <text x="440" y="23" text-anchor="middle" class="dim" style="font-size:13px">Windows PowerShell · ZdradaKali</text>
+
+  <!-- command -->
+  <g clip-path="url(#typing)">
+    <text x="24" y="72"><tspan class="prompt">PS C:\Users\Kali&gt;</tspan><tspan class="cmd"> neofetch</tspan></text>
+  </g>
+
+  <!-- logo -->
+  <g class="l d1">
+    <g fill="#2A1F4A"><rect x="48.0" y="108" width="14" height="14"/><rect x="62.0" y="108" width="14" height="14"/><rect x="76.0" y="108" width="14" height="14"/><rect x="90.0" y="108" width="14" height="14"/><rect x="104.0" y="108" width="14" height="14"/><rect x="104.0" y="122" width="14" height="14"/><rect x="90.0" y="136" width="14" height="14"/><rect x="76.0" y="150" width="14" height="14"/><rect x="62.0" y="164" width="14" height="14"/><rect x="48.0" y="178" width="14" height="14"/><rect x="48.0" y="192" width="14" height="14"/><rect x="62.0" y="192" width="14" height="14"/><rect x="76.0" y="192" width="14" height="14"/><rect x="90.0" y="192" width="14" height="14"/><rect x="104.0" y="192" width="14" height="14"/><rect x="139.0" y="108" width="14" height="14"/><rect x="195.0" y="108" width="14" height="14"/><rect x="139.0" y="122" width="14" height="14"/><rect x="181.0" y="122" width="14" height="14"/><rect x="139.0" y="136" width="14" height="14"/><rect x="167.0" y="136" width="14" height="14"/><rect x="139.0" y="150" width="14" height="14"/><rect x="153.0" y="150" width="14" height="14"/><rect x="139.0" y="164" width="14" height="14"/><rect x="167.0" y="164" width="14" height="14"/><rect x="139.0" y="178" width="14" height="14"/><rect x="181.0" y="178" width="14" height="14"/><rect x="139.0" y="192" width="14" height="14"/><rect x="195.0" y="192" width="14" height="14"/></g>
+    <g fill="url(#logo)"><rect x="44.0" y="104" width="13" height="13"/><rect x="58.0" y="104" width="13" height="13"/><rect x="72.0" y="104" width="13" height="13"/><rect x="86.0" y="104" width="13" height="13"/><rect x="100.0" y="104" width="13" height="13"/><rect x="100.0" y="118" width="13" height="13"/><rect x="86.0" y="132" width="13" height="13"/><rect x="72.0" y="146" width="13" height="13"/><rect x="58.0" y="160" width="13" height="13"/><rect x="44.0" y="174" width="13" height="13"/><rect x="44.0" y="188" width="13" height="13"/><rect x="58.0" y="188" width="13" height="13"/><rect x="72.0" y="188" width="13" height="13"/><rect x="86.0" y="188" width="13" height="13"/><rect x="100.0" y="188" width="13" height="13"/><rect x="135.0" y="104" width="13" height="13"/><rect x="191.0" y="104" width="13" height="13"/><rect x="135.0" y="118" width="13" height="13"/><rect x="177.0" y="118" width="13" height="13"/><rect x="135.0" y="132" width="13" height="13"/><rect x="163.0" y="132" width="13" height="13"/><rect x="135.0" y="146" width="13" height="13"/><rect x="149.0" y="146" width="13" height="13"/><rect x="135.0" y="160" width="13" height="13"/><rect x="163.0" y="160" width="13" height="13"/><rect x="135.0" y="174" width="13" height="13"/><rect x="177.0" y="174" width="13" height="13"/><rect x="135.0" y="188" width="13" height="13"/><rect x="191.0" y="188" width="13" height="13"/></g>
+    <text x="44" y="236" class="dim" style="font-size:13px">// tinkerer · tool maker</text>
+    <text x="44" y="256" class="dim" style="font-size:13px">// est. too many tabs ago</text>
+  </g>
+
+  <!-- info -->
+  <text x="300" y="112" class="l d2"><tspan class="t">ZdradaKali</tspan><tspan class="dim">@</tspan><tspan class="t">zdradaka.li</tspan></text>
+  <text x="300" y="134" class="l d2 dim">────────────────────────────────────</text>
+  <text x="300" y="160" class="l d3"><tspan class="k">OS</tspan><tspan class="v">: Windows 11 Pro</tspan></text>
+  <text x="300" y="184" class="l d4"><tspan class="k">CPU</tspan><tspan class="v">: AMD Ryzen 9 9950X3D</tspan></text>
+  <text x="300" y="208" class="l d5"><tspan class="k">GPU</tspan><tspan class="v">: NVIDIA RTX 5090 ASUS ROG Astral LC</tspan></text>
+  <text x="300" y="232" class="l d6"><tspan class="k">Memory</tspan><tspan class="v">: Corsair Dominator Titanium DDR5 · 64 GB</tspan></text>
+  <text x="300" y="256" class="l d7"><tspan class="k">Shell</tspan><tspan class="v">: PowerShell / CMD</tspan></text>
+  <text x="300" y="280" class="l d8"><tspan class="k">Editor</tspan><tspan class="v">: VS Code (+ Notepad++ for crimes)</tspan></text>
+  <text x="300" y="312" class="l d9"><tspan class="k">Laptop</tspan><tspan class="v">: Bazzite / Fedora</tspan></text>
+  <text x="300" y="336" class="l d10"><tspan class="k">  ├ CPU</tspan><tspan class="v">: Intel Core i7-13700H</tspan></text>
+  <text x="300" y="360" class="l d11"><tspan class="k">  ├ GPU</tspan><tspan class="v">: NVIDIA RTX 4060 Max-Q</tspan></text>
+  <text x="300" y="384" class="l d12"><tspan class="k">  └ Memory</tspan><tspan class="v">: 32 GB</tspan></text>
+  <text x="300" y="408" class="l d12"><tspan class="k">Phone</tspan><tspan class="v">: Samsung Galaxy S25 Ultra</tspan></text>
+
+  <!-- color blocks -->
+  <g class="l d13">
+    <rect x="300" y="422" width="26" height="14" fill="#6E40C9"/>
+    <rect x="326" y="422" width="26" height="14" fill="#8B5CF6"/>
+    <rect x="352" y="422" width="26" height="14" fill="#A98BFF"/>
+    <rect x="378" y="422" width="26" height="14" fill="#F0A30A"/>
+    <rect x="404" y="422" width="26" height="14" fill="#F7C04A"/>
+    <rect x="430" y="422" width="26" height="14" fill="#3FB950"/>
+    <rect x="456" y="422" width="26" height="14" fill="#58A6FF"/>
+    <rect x="482" y="422" width="26" height="14" fill="#E6EDF3"/>
+  </g>
+
+  <!-- prompt + cursor -->
+  <g class="l d14">
+    <text x="24" y="454"><tspan class="prompt">PS C:\Users\Kali&gt;</tspan></text>
+    <rect x="188" y="441" width="9" height="17" fill="#E6EDF3" class="cursor"/>
+  </g>
+</svg>
