@@ -18,11 +18,11 @@
     <animateTransform attributeName="transform" type="translate" values="0 0;0 28;0 56;0 84;0 112;0 140;0 168;0 196;0 224" keyTimes="0.0000;0.1111;0.2222;0.3333;0.4444;0.5556;0.6667;0.7778;0.8889" dur="9.9s" calcMode="discrete" repeatCount="indefinite"/>
   </g>
   <text x="94" y="104" class="e">Windows 11 Pro</text><text x="796" y="104" class="tag" text-anchor="end">[daily driver]</text>
-<text x="94" y="132" class="e">macOS</text><text x="796" y="132" class="tag" text-anchor="end">[been there]</text>
+<text x="94" y="132" class="e">macOS</text><text x="796" y="132" class="tag" text-anchor="end">[laptop]</text>
 <text x="94" y="160" class="e">Ubuntu</text><text x="796" y="160" class="tag" text-anchor="end">[been there]</text>
 <text x="94" y="188" class="e">Debian</text><text x="796" y="188" class="tag" text-anchor="end">[been there]</text>
 <text x="94" y="216" class="e">Arch Linux</text><text x="796" y="216" class="tag" text-anchor="end">[btw]</text>
-<text x="94" y="244" class="e">Fedora / Bazzite</text><text x="796" y="244" class="tag" text-anchor="end">[laptop]</text>
+<text x="94" y="244" class="e">Fedora / Bazzite</text><text x="796" y="244" class="tag" text-anchor="end">[tmyk]</text>
 <text x="94" y="272" class="e">Kali Linux</text><text x="796" y="272" class="tag" text-anchor="end">[name checks out]</text>
 <text x="94" y="300" class="e">Android</text><text x="796" y="300" class="tag" text-anchor="end">[phone]</text>
 <text x="94" y="328" class="e">iOS</text><text x="796" y="328" class="tag" text-anchor="end">[been there]</text>
