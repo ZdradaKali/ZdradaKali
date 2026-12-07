@@ -1,17 +1,10 @@
-<!-- ░░ HEADER ░░ -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:6E40C9,100:F0A30A&height=200&section=header&text=ZdradaKali&fontSize=60&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=part-time%20programmer%20%C2%B7%20full-time%20tinkerer&descAlignY=60&descSize=17&stroke=ffffff&strokeWidth=1" alt="ZdradaKali" />
+<img src="./assets/cards/hero.svg" width="100%" alt="Hey, I'm ZdradaKali. Part-time programmer, full-time tinkerer." />
 
 <div align="center">
 
-<a href="https://github.com/ZdradaKali">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2800&pause=800&color=F0A30A&center=true&vCenter=true&width=600&lines=If+it+annoys+me+twice%2C+I+script+it.;Windows+automation+%C2%B7+game+modding+%C2%B7+web+stuff;Currently%3A+putting+Stable+Diffusion+in+a+phone+%F0%9F%93%B1;Three+names%2C+one+person%2C+zero+regrets+(some+regrets)" alt="Typing intro" />
-</a>
-
-<br><br>
-
 [![Website](https://img.shields.io/badge/zdradaka.li-0D1117?style=for-the-badge&logo=googlechrome&logoColor=F0A30A)](https://www.zdradaka.li)
 [![Steam](https://img.shields.io/badge/Yani%20Neco-0D1117?style=for-the-badge&logo=steam&logoColor=A98BFF)](https://steamcommunity.com/id/0peraGX/)
-![Discord](https://img.shields.io/badge/hess__ch-0D1117?style=for-the-badge&logo=discord&logoColor=5865F2)
+![Discord](https://img.shields.io/badge/sato.yaniko-0D1117?style=for-the-badge&logo=discord&logoColor=5865F2)
 <img src="https://komarev.com/ghpvc/?username=ZdradaKali&style=for-the-badge&color=6E40C9&label=visitors" alt="Profile views" />
 
 </div>
@@ -20,33 +13,49 @@
 
 <img src="./assets/headers/whoami.svg" width="100%" alt="> whoami" />
 
-```powershell
-PS C:\Users\Kali> Get-Human ZdradaKali | Format-List
-
-Name      : ZdradaKali
-AKA       : Yani Neco (Steam), hess_ch (Discord)
-Class     : Part-time programmer, full-time tinkerer
-Method    : break it -> understand it -> fix it better -> repeat
-Builds    : Windows scripts, game modding tools, web projects, self-hosted stuff
-Sidequest : AI image generation, design, video editing
-Status    : probably has 47 tabs open right now
-```
+<img src="./assets/cards/about.svg" width="100%" alt="About me: self-taught tinkerer. Windows automation, game modding, web and self-hosting, AI image generation." />
 
 <br>
 
 <img src="./assets/headers/quest-active.svg" width="100%" alt="> Get-Quest -Active" />
 
-### 🧪 [StabilityMatrix: Pocket Edition](https://github.com/ZdradaKali/StabilityMatrix)
+<a href="https://github.com/ZdradaKali/StabilityMatrix">
+  <img src="./assets/cards/smpe.svg" width="100%" alt="StabilityMatrix: Pocket Edition" />
+</a>
 
-My fork of [LykosAI/StabilityMatrix](https://github.com/LykosAI/StabilityMatrix) that puts your whole Stable Diffusion setup in your pocket.
-Scan a QR code, and your phone gets the keys to the forge: launch packages, watch the console, generate with the full Inference toolkit, browse Civitai and dig through your gallery. All of it over LAN or Tailscale, while the desktop GPU does the actual sweating.
+<div align="center">
 
-![Fork](https://img.shields.io/badge/fork%20of-LykosAI%2FStabilityMatrix-6E40C9?style=flat-square&logo=github&logoColor=white)
+[![Fork](https://img.shields.io/badge/fork%20of-LykosAI%2FStabilityMatrix-6E40C9?style=flat-square&logo=github&logoColor=white)](https://github.com/LykosAI/StabilityMatrix)
 ![C#](https://img.shields.io/badge/C%23-.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![Tailscale](https://img.shields.io/badge/works%20over-Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white)
 ![Roadmap](https://img.shields.io/badge/roadmap-9%2F15%20done-F0A30A?style=flat-square)
 
-#### 📍 Roadmap
+</div>
+
+A fork of [Stability Matrix](https://github.com/LykosAI/StabilityMatrix) with a built-in remote access API. Scan a QR code and your phone can launch packages, watch the console, drive the Inference tabs in real time, browse Civitai and dig through your gallery. The desktop GPU does the actual sweating.
+
+<table>
+<tr>
+<th align="left" width="50%">🚧 In progress</th>
+<th align="left" width="50%">📅 Planned</th>
+</tr>
+<tr>
+<td valign="top">
+
+- ControlNet / IP-Adapter image input from the phone
+- Regional Prompt zones on mobile
+- Mobile UI polish
+
+</td>
+<td valign="top">
+
+- Native Android app (APK)
+- Notification when a generation finishes
+- Keep in sync with upstream Stability Matrix releases
+
+</td>
+</tr>
+</table>
 
 <details>
 <summary><b>✅ Done (9)</b></summary>
@@ -64,79 +73,29 @@ Scan a QR code, and your phone gets the keys to the forge: launch packages, watc
 
 </details>
 
-**🚧 In progress**
-
-- [ ] ControlNet / IP-Adapter image input from the phone
-- [ ] Regional Prompt zones on mobile
-- [ ] Mobile UI polish
-
-**📅 Planned**
-
-- [ ] Native Android app (APK)
-- [ ] Notification when a generation finishes
-- [ ] Keep in sync with upstream Stability Matrix releases
-
 <br>
 
 <img src="./assets/headers/quest-completed.svg" width="100%" alt="> Get-Quest -Completed" />
 
-<table>
-<tr>
-<td valign="top">
+<a href="https://github.com/ZdradaKali/Palworld-UE4SS-Workshop-Helper">
+  <img src="./assets/cards/palworld.svg" width="100%" alt="Palworld UE4SS Workshop Helper" />
+</a>
 
-### 🦖 [Palworld UE4SS Workshop Helper](https://github.com/ZdradaKali/Palworld-UE4SS-Workshop-Helper)
+<div align="center">
 
-Run Experimental UE4SS builds in Palworld **without** breaking Workshop mod detection.
-Client & co-op setup, dedicated-server mod sync, crash diagnosis, Workshop resync recovery, backups. Every step is previewed and confirmed before anything touches your files.
-
-[![Latest release](https://img.shields.io/github/v/release/ZdradaKali/Palworld-UE4SS-Workshop-Helper?style=flat-square&label=latest&color=6E40C9)](https://github.com/ZdradaKali/Palworld-UE4SS-Workshop-Helper/releases/latest)
+[![Latest release](https://img.shields.io/github/v/release/ZdradaKali/Palworld-UE4SS-Workshop-Helper?style=flat-square&label=latest&color=3FB950)](https://github.com/ZdradaKali/Palworld-UE4SS-Workshop-Helper/releases/latest)
 ![Windows](https://img.shields.io/badge/Windows-only-0078D6?style=flat-square&logo=windows11&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
 
-</td>
-</tr>
-</table>
+</div>
+
+Two standalone Windows helpers to run an Experimental UE4SS build in Palworld while keeping Workshop dependency detection intact. Covers client & co-op setup, Windows dedicated servers with mod sync, crash diagnosis and Workshop resync recovery. Readable source, and every step is previewed, confirmed and backed up before anything touches your files.
 
 <br>
 
 <img src="./assets/headers/inventory.svg" width="100%" alt="> Get-Inventory" />
 
-<div align="center">
-
-<table>
-<tr>
-<td align="center" width="50%">
-
-**⚔️ Code & scripting**<br><br>
-<img src="https://skillicons.dev/icons?i=js,ts,powershell&theme=dark" alt="JavaScript, TypeScript, PowerShell" /><br>
-<img src="https://img.shields.io/badge/Windows%20CMD-101010?style=flat-square&logo=windows-terminal&logoColor=white" alt="Windows CMD" />
-
-</td>
-<td align="center" width="50%">
-
-**📖 Currently learning**<br><br>
-<img src="https://skillicons.dev/icons?i=html,css&theme=dark" alt="HTML, CSS" /><br>
-<sub>leveling up, slowly but surely</sub>
-
-</td>
-</tr>
-<tr>
-<td align="center">
-
-**🛠️ Editors & web tools**<br><br>
-<img src="https://skillicons.dev/icons?i=vscode,sublime,idea,wordpress&theme=dark" alt="VS Code, Sublime Text, IntelliJ IDEA, WordPress" />
-
-</td>
-<td align="center">
-
-**🎨 Creative tools**<br><br>
-<img src="https://skillicons.dev/icons?i=ps,pr,ae,figma&theme=dark" alt="Photoshop, Premiere Pro, After Effects, Figma" />
-
-</td>
-</tr>
-</table>
-
-</div>
+<img src="./assets/cards/toolbox.svg" width="100%" alt="Toolbox. Code and scripting: JavaScript, TypeScript, PowerShell, Windows CMD. Editors and web: VS Code, Sublime Text, IntelliJ IDEA, WordPress. Creative: Photoshop, Premiere Pro, After Effects, Figma. Currently learning: HTML, CSS." />
 
 <br>
 
@@ -204,4 +163,4 @@ Client & co-op setup, dedicated-server mod sync, crash diagnosis, Workshop resyn
   </a>
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:F0A30A,100:6E40C9&height=110&section=footer&animation=fadeIn" alt="" />
+<img src="./assets/cards/footer.svg" width="100%" alt="Thanks for scrolling" />

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="130" viewBox="0 0 880 130" role="img" aria-label="Thanks for scrolling">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#A98BFF"/><stop offset="1" stop-color="#F0A30A"/></linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#6E40C9" stop-opacity=".35"/><stop offset="1" stop-color="#6E40C9" stop-opacity="0"/></radialGradient>
+  </defs>
+  <style>
+    .lbl{font-family:'Cascadia Code','Fira Code',Consolas,'DejaVu Sans Mono',monospace;font-size:12px;letter-spacing:3px;font-weight:700}
+    .ttl{font-family:'Segoe UI','Inter',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif;font-size:32px;font-weight:800;fill:#E6EDF3}
+    .ttl2{font-family:'Segoe UI','Inter',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif;font-size:32px;font-weight:800}
+    .tag{font-family:'Segoe UI','Inter',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif;font-size:14.5px;fill:#8B949E}
+    .chip{font-family:'Cascadia Code','Fira Code',Consolas,'DejaVu Sans Mono',monospace;font-size:12px;fill:#C9D1D9}
+    .grp{font-family:'Cascadia Code','Fira Code',Consolas,'DejaVu Sans Mono',monospace;font-size:12px;font-weight:700;fill:#F0A30A;letter-spacing:1px}
+    .tm{font-family:'Cascadia Code','Fira Code',Consolas,'DejaVu Sans Mono',monospace;font-size:12.5px}
+    .in{opacity:0;animation:in .5s ease-out forwards}
+    @keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+    .w1{animation:wv 7s linear infinite} .w2{animation:wv 11s linear infinite reverse}
+    @keyframes wv{to{transform:translateX(-440px)}}
+  </style>
+  <clipPath id="c"><rect x=".5" y=".5" width="879" height="129" rx="14"/></clipPath>
+  <rect x=".5" y=".5" width="879" height="129" rx="14" fill="#0D1117" stroke="#30363D"/>
+  <g clip-path="url(#c)">
+    <path class="w2" opacity=".35" fill="url(#g)" d="M0 96 Q 110 70 220 96 T 440 96 T 660 96 T 880 96 T 1100 96 T 1320 96 V 140 H 0 Z"/>
+    <path class="w1" opacity=".7" fill="url(#g)" d="M0 104 Q 110 124 220 104 T 440 104 T 660 104 T 880 104 T 1100 104 T 1320 104 V 140 H 0 Z"/>
+  </g>
+  <text x="440.0" y="46" text-anchor="middle" style="font-family:'Cascadia Code','Fira Code',Consolas,'DejaVu Sans Mono',monospace;font-size:14px;fill:#C9D1D9"><tspan fill="#3FB950">PS&gt;</tspan> exit</text>
+  <text x="440.0" y="70" text-anchor="middle" class="tag" style="font-size:13px">thanks for scrolling. come back later, I'll have broken something new.</text>
+</svg>

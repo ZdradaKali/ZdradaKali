@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="290" viewBox="0 0 880 290" role="img" aria-label="About ZdradaKali: self-taught tinkerer building Windows automation, game modding tools, web projects and self-hosted stuff">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#A98BFF"/><stop offset="1" stop-color="#F0A30A"/></linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#6E40C9" stop-opacity=".35"/><stop offset="1" stop-color="#6E40C9" stop-opacity="0"/></radialGradient>
+  </defs>
+  <style>
+    .lbl{font-family:'Cascadia Code','Fira Code',Consolas,'DejaVu Sans Mono',monospace;font-size:12px;letter-spacing:3px;font-weight:700}
+    .ttl{font-family:'Segoe UI','Inter',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif;font-size:32px;font-weight:800;fill:#E6EDF3}
+    .ttl2{font-family:'Segoe UI','Inter',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif;font-size:32px;font-weight:800}
+    .tag{font-family:'Segoe UI','Inter',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif;font-size:14.5px;fill:#8B949E}
+    .chip{font-family:'Cascadia Code','Fira Code',Consolas,'DejaVu Sans Mono',monospace;font-size:12px;fill:#C9D1D9}
+    .grp{font-family:'Cascadia Code','Fira Code',Consolas,'DejaVu Sans Mono',monospace;font-size:12px;font-weight:700;fill:#F0A30A;letter-spacing:1px}
+    .tm{font-family:'Cascadia Code','Fira Code',Consolas,'DejaVu Sans Mono',monospace;font-size:12.5px}
+    .in{opacity:0;animation:in .5s ease-out forwards}
+    @keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+    .cur{animation:b 1s steps(1) infinite} @keyframes b{50%{opacity:0}}
+  </style>
+  <rect x=".5" y=".5" width="879" height="289" rx="14" fill="#0D1117" stroke="#30363D"/>
+  <circle cx="120" cy="240" r="170" fill="url(#glow)"/>
+  <g class="in" style="animation-delay:.1s"><text x="36" y="52" class="lbl" fill="#F0A30A">ABOUT ME</text></g>
+  <g class="in" style="animation-delay:.25s">
+    <text x="36" y="94" class="ttl">I build the tool</text>
+    <text x="36" y="132" class="ttl2" fill="url(#g)">nobody else made.</text></g>
+  <g class="in" style="animation-delay:.4s">
+    <text x="36" y="166" class="tag">Self-taught. I learn by breaking things,</text>
+    <text x="36" y="186" class="tag">then fixing them a bit better than before.</text></g>
+  <g class="in" style="animation-delay:.55s"><rect x="36" y="206" width="150" height="24" rx="12" fill="#161B22" stroke="#30363D"/><text x="111" y="222" text-anchor="middle" class="chip">Windows automation</text><rect x="194" y="206" width="106" height="24" rx="12" fill="#161B22" stroke="#30363D"/><text x="247" y="222" text-anchor="middle" class="chip">game modding</text><rect x="36" y="236" width="150" height="24" rx="12" fill="#161B22" stroke="#30363D"/><text x="111" y="252" text-anchor="middle" class="chip">web &amp; self-hosting</text><rect x="194" y="236" width="106" height="24" rx="12" fill="#161B22" stroke="#30363D"/><text x="247" y="252" text-anchor="middle" class="chip">AI image gen</text></g>
+  <g class="in" style="animation-delay:.3s">
+    <rect x="470" y="32" width="380" height="196" rx="10" fill="#010409" stroke="#30363D"/>
+    <path d="M470 58V42A10 10 0 0 1 480 32H840A10 10 0 0 1 850 42V58Z" fill="#161B22"/>
+    <circle cx="486" cy="45" r="4.5" fill="#FF5F57"/><circle cx="501" cy="45" r="4.5" fill="#FEBC2E"/><circle cx="516" cy="45" r="4.5" fill="#28C840"/>
+    <text x="660.0" y="49" text-anchor="middle" style="font-family:'Cascadia Code','Fira Code',Consolas,'DejaVu Sans Mono',monospace;font-size:11px;fill:#6E7681">Windows PowerShell</text></g><text x="486" y="80" class="tm in" style="animation-delay:0.50s"><tspan fill="#3FB950">PS&gt;</tspan><tspan fill="#E6EDF3"> Get-Human ZdradaKali | fl</tspan></text>
+<text x="486" y="99" class="tm in" style="animation-delay:0.68s"></text>
+<text x="486" y="118" class="tm in" style="animation-delay:0.86s"><tspan fill="#F0A30A">Name    </tspan><tspan fill="#6E7681">: </tspan><tspan fill="#C9D1D9">ZdradaKali</tspan></text>
+<text x="486" y="137" class="tm in" style="animation-delay:1.04s"><tspan fill="#F0A30A">AKA     </tspan><tspan fill="#6E7681">: </tspan><tspan fill="#C9D1D9">Yani Neco, sato.yaniko</tspan></text>
+<text x="486" y="156" class="tm in" style="animation-delay:1.22s"><tspan fill="#F0A30A">Class   </tspan><tspan fill="#6E7681">: </tspan><tspan fill="#C9D1D9">part-time dev, full-time tinkerer</tspan></text>
+<text x="486" y="175" class="tm in" style="animation-delay:1.40s"><tspan fill="#F0A30A">Method  </tspan><tspan fill="#6E7681">: </tspan><tspan fill="#C9D1D9">break -&gt; understand -&gt; fix -&gt; repeat</tspan></text>
+<text x="486" y="194" class="tm in" style="animation-delay:1.58s"><tspan fill="#F0A30A">Status  </tspan><tspan fill="#6E7681">: </tspan><tspan fill="#C9D1D9">probably 47 tabs deep</tspan></text>
+<text x="486" y="213" class="tm in" style="animation-delay:1.76s"><tspan fill="#3FB950">PS&gt;</tspan><tspan fill="#E6EDF3" class="cur"> _</tspan></text>
+
+</svg>

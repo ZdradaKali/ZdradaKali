@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="260" viewBox="0 0 880 260" role="img" aria-label="Palworld UE4SS Workshop Helper: run Experimental UE4SS builds without breaking Workshop mod detection">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#3FB950"/><stop offset="1" stop-color="#58A6FF"/></linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#3FB950" stop-opacity=".22"/><stop offset="1" stop-color="#3FB950" stop-opacity="0"/></radialGradient>
+  </defs>
+  <style>
+    .lbl{font-family:'Cascadia Code','Fira Code',Consolas,'DejaVu Sans Mono',monospace;font-size:12px;letter-spacing:3px;font-weight:700}
+    .ttl{font-family:'Segoe UI','Inter',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif;font-size:32px;font-weight:800;fill:#E6EDF3}
+    .ttl2{font-family:'Segoe UI','Inter',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif;font-size:32px;font-weight:800}
+    .tag{font-family:'Segoe UI','Inter',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif;font-size:14.5px;fill:#8B949E}
+    .chip{font-family:'Cascadia Code','Fira Code',Consolas,'DejaVu Sans Mono',monospace;font-size:12px;fill:#C9D1D9}
+    .in{opacity:0;animation:in .5s ease-out forwards}
+    @keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+    .tm{font-family:'Cascadia Code','Fira Code',Consolas,'DejaVu Sans Mono',monospace;font-size:12.5px}
+    @keyframes t0{0%,4.4%{opacity:0}5.9%,92%{opacity:1}97%,100%{opacity:0}} .t0{animation:t0 9.0s infinite}
+@keyframes t1{0%,12.8%{opacity:0}14.3%,92%{opacity:1}97%,100%{opacity:0}} .t1{animation:t1 9.0s infinite}
+@keyframes t2{0%,21.1%{opacity:0}22.6%,92%{opacity:1}97%,100%{opacity:0}} .t2{animation:t2 9.0s infinite}
+@keyframes t3{0%,29.4%{opacity:0}30.9%,92%{opacity:1}97%,100%{opacity:0}} .t3{animation:t3 9.0s infinite}
+@keyframes t4{0%,37.8%{opacity:0}39.3%,92%{opacity:1}97%,100%{opacity:0}} .t4{animation:t4 9.0s infinite}
+@keyframes t5{0%,46.1%{opacity:0}47.6%,92%{opacity:1}97%,100%{opacity:0}} .t5{animation:t5 9.0s infinite}
+@keyframes t6{0%,54.4%{opacity:0}55.9%,92%{opacity:1}97%,100%{opacity:0}} .t6{animation:t6 9.0s infinite}
+@keyframes t7{0%,62.8%{opacity:0}64.3%,92%{opacity:1}97%,100%{opacity:0}} .t7{animation:t7 9.0s infinite}
+
+  </style>
+  <rect x=".5" y=".5" width="879" height="259" rx="14" fill="#0D1117" stroke="#30363D"/>
+  <circle cx="760" cy="40" r="160" fill="url(#glow)"/>
+  <g class="in" style="animation-delay:.1s"><text x="36" y="52" class="lbl" fill="#3FB950">SHIPPED</text></g>
+  <g class="in" style="animation-delay:.25s">
+    <text x="36" y="94" class="ttl">Palworld UE4SS</text>
+    <text x="36" y="132" class="ttl2" fill="url(#g)">Workshop Helper</text>
+  </g>
+  <g class="in" style="animation-delay:.4s">
+    <text x="36" y="166" class="tag">Experimental UE4SS, without breaking</text>
+    <text x="36" y="186" class="tag">Workshop mod detection.</text>
+  </g>
+  <g class="in" style="animation-delay:.55s"><rect x="36" y="206" width="121" height="24" rx="12" fill="#161B22" stroke="#30363D"/><text x="96" y="222" text-anchor="middle" class="chip">client &amp; co-op</text><rect x="164.8" y="206" width="135" height="24" rx="12" fill="#161B22" stroke="#30363D"/><text x="232" y="222" text-anchor="middle" class="chip">dedicated server</text><rect x="308.0" y="206" width="70" height="24" rx="12" fill="#161B22" stroke="#30363D"/><text x="343" y="222" text-anchor="middle" class="chip">backups</text></g>
+
+  <g class="in" style="animation-delay:.3s">
+    <rect x="470" y="32" width="380" height="208" rx="10" fill="#010409" stroke="#30363D"/>
+    <path d="M470 58V42A10 10 0 0 1 480 32H840A10 10 0 0 1 850 42V58Z" fill="#161B22"/>
+    <circle cx="486" cy="45" r="4.5" fill="#FF5F57"/><circle cx="501" cy="45" r="4.5" fill="#FEBC2E"/><circle cx="516" cy="45" r="4.5" fill="#28C840"/>
+    <text x="660.0" y="49" text-anchor="middle" style="font-family:'Cascadia Code','Fira Code',Consolas,'DejaVu Sans Mono',monospace;font-size:11px;fill:#6E7681">PowerShell</text>
+  </g>
+  <text x="486" y="80" class="tm t0"><tspan fill="#3FB950">PS&gt;</tspan><tspan fill="#E6EDF3"> .\Palworld-Helper.ps1</tspan></text>
+<text x="486" y="99" class="tm t1"><tspan fill="#3FB950">[✓]</tspan><tspan fill="#C9D1D9"> Palworld install found</tspan></text>
+<text x="486" y="118" class="tm t2"><tspan fill="#3FB950">[✓]</tspan><tspan fill="#C9D1D9"> Experimental UE4SS build detected</tspan></text>
+<text x="486" y="137" class="tm t3"><tspan fill="#3FB950">[✓]</tspan><tspan fill="#C9D1D9"> Workshop dependency detection intact</tspan></text>
+<text x="486" y="156" class="tm t4"><tspan fill="#F0A30A">[?]</tspan><tspan fill="#C9D1D9"> Apply changes? (backup first) [Y/n] Y</tspan></text>
+<text x="486" y="175" class="tm t5"><tspan fill="#3FB950">[✓]</tspan><tspan fill="#C9D1D9"> Backup created</tspan></text>
+<text x="486" y="194" class="tm t6"><tspan fill="#58A6FF">[i]</tspan><tspan fill="#C9D1D9"> Dedicated server: mods synced</tspan></text>
+<text x="486" y="213" class="tm t7"><tspan fill="#3FB950">[✓]</tspan><tspan fill="#C9D1D9"> All good. Go catch some Pals.</tspan></text>
+
+</svg>

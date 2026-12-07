@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="260" viewBox="0 0 880 260" role="img" aria-label="StabilityMatrix Pocket Edition: control your Stable Diffusion PC from your phone over LAN or Tailscale">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#A98BFF"/><stop offset="1" stop-color="#F0A30A"/></linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#6E40C9" stop-opacity=".35"/><stop offset="1" stop-color="#6E40C9" stop-opacity="0"/></radialGradient>
+    <linearGradient id="art" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6E40C9"/><stop offset=".55" stop-color="#E0679A"/><stop offset="1" stop-color="#F0A30A"/></linearGradient>
+    <clipPath id="screen"><rect x="752" y="70" width="76" height="150" rx="6"/></clipPath>
+    <clipPath id="gen"><rect x="758" y="104" width="64" height="0">
+      <animate attributeName="height" values="0;0;64;64;0" keyTimes="0;.15;.6;.92;1" dur="5s" repeatCount="indefinite"/></rect></clipPath>
+  </defs>
+  <style>
+    .lbl{font-family:'Cascadia Code','Fira Code',Consolas,'DejaVu Sans Mono',monospace;font-size:12px;letter-spacing:3px;font-weight:700}
+    .ttl{font-family:'Segoe UI','Inter',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif;font-size:32px;font-weight:800;fill:#E6EDF3}
+    .ttl2{font-family:'Segoe UI','Inter',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif;font-size:32px;font-weight:800}
+    .tag{font-family:'Segoe UI','Inter',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif;font-size:14.5px;fill:#8B949E}
+    .chip{font-family:'Cascadia Code','Fira Code',Consolas,'DejaVu Sans Mono',monospace;font-size:12px;fill:#C9D1D9}
+    .in{opacity:0;animation:in .5s ease-out forwards}
+    @keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+    .wire{stroke-dasharray:6 6;animation:flow 1s linear infinite} @keyframes flow{to{stroke-dashoffset:-12}}
+    .fan{transform-origin:575px 150px;animation:spin 1.2s linear infinite} @keyframes spin{to{transform:rotate(360deg)}}
+    .pulse{animation:pulse 5s ease-in-out infinite} @keyframes pulse{0%,10%{opacity:1}20%,85%{opacity:.35}100%{opacity:1}}
+    .mono{font-family:'Cascadia Code','Fira Code',Consolas,'DejaVu Sans Mono',monospace;font-size:10px;fill:#8B949E}
+  </style>
+  <rect x=".5" y=".5" width="879" height="259" rx="14" fill="#0D1117" stroke="#30363D"/>
+  <circle cx="760" cy="40" r="160" fill="url(#glow)"/>
+
+  <g class="in" style="animation-delay:.1s"><text x="36" y="52" class="lbl" fill="#F0A30A">CURRENT SIDE QUEST</text></g>
+  <g class="in" style="animation-delay:.25s">
+    <text x="36" y="94" class="ttl">StabilityMatrix</text>
+    <text x="36" y="132" class="ttl2" fill="url(#g)">Pocket Edition</text>
+  </g>
+  <g class="in" style="animation-delay:.4s"><text x="36" y="166" class="tag">Your Stable Diffusion rig, remote-controlled from your phone.</text></g>
+  <g class="in" style="animation-delay:.55s"><rect x="36" y="192" width="92" height="24" rx="12" fill="#161B22" stroke="#30363D"/><text x="82" y="208" text-anchor="middle" class="chip">QR pairing</text><rect x="136.0" y="192" width="128" height="24" rx="12" fill="#161B22" stroke="#30363D"/><text x="200" y="208" text-anchor="middle" class="chip">LAN · Tailscale</text><rect x="272.0" y="192" width="157" height="24" rx="12" fill="#161B22" stroke="#30363D"/><text x="350" y="208" text-anchor="middle" class="chip">live Inference sync</text></g>
+
+  <!-- desktop -->
+  <g class="in" style="animation-delay:.3s">
+    <rect x="520" y="86" width="110" height="128" rx="10" fill="#161B22" stroke="#30363D"/>
+    <rect x="532" y="98" width="86" height="8" rx="4" fill="#30363D"/>
+    <rect x="532" y="112" width="54" height="6" rx="3" fill="#21262D"/>
+    <circle cx="575" cy="150" r="22" fill="#0D1117" stroke="#30363D"/>
+    <g class="fan" fill="#6E40C9">
+      <path d="M575 150 L575 131 A6 6 0 0 1 583 137 Z"/><path d="M575 150 L594 150 A6 6 0 0 1 588 158 Z"/>
+      <path d="M575 150 L575 169 A6 6 0 0 1 567 163 Z"/><path d="M575 150 L556 150 A6 6 0 0 1 562 142 Z"/>
+    </g>
+    <circle cx="575" cy="150" r="4" fill="#F0A30A"/>
+    <rect x="532" y="186" width="86" height="16" rx="4" fill="#0D1117" stroke="#30363D"/>
+    <text x="575" y="198" text-anchor="middle" class="mono" fill="#F0A30A" style="fill:#F0A30A">RTX 5090</text>
+  </g>
+
+  <!-- wire -->
+  <path d="M630 150 C 680 150, 700 145, 748 145" fill="none" stroke="url(#g)" stroke-width="2" class="wire"/>
+  <circle r="4" fill="#F0A30A"><animateMotion dur="1.8s" repeatCount="indefinite" path="M630 150 C 680 150, 700 145, 748 145"/></circle>
+  <circle r="3" fill="#A98BFF"><animateMotion dur="1.8s" begin=".9s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear" path="M630 150 C 680 150, 700 145, 748 145"/></circle>
+  <text x="689" y="132" text-anchor="middle" class="mono">LAN / Tailscale</text>
+
+  <!-- phone -->
+  <g class="in" style="animation-delay:.45s">
+    <rect x="746" y="62" width="88" height="166" rx="14" fill="#161B22" stroke="#484F58" stroke-width="2"/>
+    <g clip-path="url(#screen)">
+      <rect x="752" y="70" width="76" height="150" fill="#0D1117"/>
+      <rect x="758" y="78" width="64" height="18" rx="4" fill="#161B22" stroke="#30363D"/>
+      <rect x="763" y="85" width="36" height="4" rx="2" fill="#484F58"/>
+      <rect x="758" y="104" width="64" height="64" rx="4" fill="#161B22"/>
+      <rect x="758" y="104" width="64" height="64" rx="4" fill="url(#art)" clip-path="url(#gen)"/>
+      <rect x="758" y="176" width="64" height="8" rx="3" fill="#21262D"/>
+      <rect x="758" y="190" width="64" height="20" rx="6" fill="url(#g)" class="pulse"/>
+      <text x="790" y="204" text-anchor="middle" style="font-family:'Segoe UI','Inter',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif;font-size:9px;font-weight:700;fill:#0D1117">GENERATE</text>
+    </g>
+    <rect x="778" y="66" width="24" height="3" rx="1.5" fill="#30363D"/>
+  </g>
+</svg>
