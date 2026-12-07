@@ -150,23 +150,11 @@ Client & co-op setup, dedicated-server mod sync, crash diagnosis, Workshop resyn
 
 </details>
 
-<details>
-<summary><b>💿 Operating systems I've lived on</b></summary>
-<br>
+## `> Select-OS`
 
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows11&logoColor=white)
-![macOS](https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
-![Debian](https://img.shields.io/badge/Debian-A81D33?style=flat-square&logo=debian&logoColor=white)
-![Arch Linux](https://img.shields.io/badge/Arch%20Linux-1793D1?style=flat-square&logo=arch-linux&logoColor=white)
-![Fedora](https://img.shields.io/badge/Fedora-51A2DA?style=flat-square&logo=fedora&logoColor=white)
-![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?style=flat-square&logo=kali-linux&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-![iOS](https://img.shields.io/badge/iOS-000000?style=flat-square&logo=ios&logoColor=white)
-
-<sub>Yes, I use Arch btw. Sometimes.</sub>
-
-</details>
+<div align="center">
+  <img src="./assets/os-boot.svg" width="100%" alt="Operating systems I've used: Windows 11 Pro (daily driver), macOS, Ubuntu, Debian, Arch Linux, Fedora / Bazzite (laptop), Kali Linux, Android (phone), iOS" />
+</div>
 
 <br>
 
@@ -174,12 +162,12 @@ Client & co-op setup, dedicated-server mod sync, crash diagnosis, Workshop resyn
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ZdradaKali&show_icons=true&hide_border=true&bg_color=0D1117&title_color=F0A30A&icon_color=A98BFF&text_color=C9D1D9&rank_icon=github" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZdradaKali&layout=compact&hide_border=true&bg_color=0D1117&title_color=F0A30A&text_color=C9D1D9&langs_count=6" alt="Top languages" />
+<img src="./assets/stats.svg" width="49%" alt="GitHub stats" />
+<img src="./assets/langs.svg" width="49%" alt="Top languages" />
 
 <img src="https://streak-stats.demolab.com?user=ZdradaKali&hide_border=true&background=0D1117&ring=F0A30A&fire=F0A30A&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=F0A30A&sideLabels=A98BFF&dates=6E7681&stroke=30363D" alt="GitHub streak" />
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ZdradaKali&bg_color=0D1117&color=A98BFF&line=F0A30A&point=FFFFFF&area=true&area_color=6E40C9&hide_border=true&title_color=F0A30A" alt="Contribution graph" />
+<sub>stats cards are generated daily by a GitHub Action in this repo, no third-party server involved</sub>
 
 </div>
 

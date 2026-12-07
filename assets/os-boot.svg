@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="460" viewBox="0 0 880 460" role="img" aria-label="Operating systems I've used: Windows 11 Pro, macOS, Ubuntu, Debian, Arch Linux, Fedora / Bazzite, Kali Linux, Android, iOS">
+  <style>
+    text{font-family:'Cascadia Code','Fira Code',Consolas,'DejaVu Sans Mono',monospace;font-size:15px}
+    .e{fill:#C9D1D9} .tag{fill:#8B949E;font-size:13px} .dim{fill:#8B949E;font-size:13px}
+    .title{fill:#E6EDF3;font-size:15px}
+    .cursor{animation:b 1s steps(1) infinite} @keyframes b{50%{opacity:0}}
+  </style>
+  <defs>
+    <linearGradient id="hl" x1="0" x2="1"><stop offset="0" stop-color="#6E40C9"/><stop offset="1" stop-color="#F0A30A"/></linearGradient>
+  </defs>
+  <rect x=".5" y=".5" width="879" height="459" rx="12" fill="#05070A" stroke="#30363D"/>
+  <text x="440" y="44" text-anchor="middle" class="title">GNU GRUB  version 2.12  <tspan fill="#6E7681">·  ZdradaKali edition</tspan></text>
+  <rect x="60" y="70" width="760" height="276" fill="none" stroke="#8B949E" stroke-width="1"/>
+  <rect x="64" y="74" width="752" height="268" fill="none" stroke="#30363D" stroke-width="1"/>
+  <g>
+    <rect x="70" y="85" width="740" height="26" rx="3" fill="url(#hl)" opacity=".85"/>
+    <text x="78" y="104" style="font-size:15px;fill:#fff;font-weight:700">›</text>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 28;0 56;0 84;0 112;0 140;0 168;0 196;0 224" keyTimes="0.0000;0.1111;0.2222;0.3333;0.4444;0.5556;0.6667;0.7778;0.8889" dur="9.9s" calcMode="discrete" repeatCount="indefinite"/>
+  </g>
+  <text x="94" y="104" class="e">Windows 11 Pro</text><text x="796" y="104" class="tag" text-anchor="end">[daily driver]</text>
+<text x="94" y="132" class="e">macOS</text><text x="796" y="132" class="tag" text-anchor="end">[been there]</text>
+<text x="94" y="160" class="e">Ubuntu</text><text x="796" y="160" class="tag" text-anchor="end">[been there]</text>
+<text x="94" y="188" class="e">Debian</text><text x="796" y="188" class="tag" text-anchor="end">[been there]</text>
+<text x="94" y="216" class="e">Arch Linux</text><text x="796" y="216" class="tag" text-anchor="end">[btw]</text>
+<text x="94" y="244" class="e">Fedora / Bazzite</text><text x="796" y="244" class="tag" text-anchor="end">[laptop]</text>
+<text x="94" y="272" class="e">Kali Linux</text><text x="796" y="272" class="tag" text-anchor="end">[name checks out]</text>
+<text x="94" y="300" class="e">Android</text><text x="796" y="300" class="tag" text-anchor="end">[phone]</text>
+<text x="94" y="328" class="e">iOS</text><text x="796" y="328" class="tag" text-anchor="end">[been there]</text>
+
+  <text x="440" y="376" text-anchor="middle" class="dim">Use the ↑ and ↓ keys to select. Press enter to boot.</text>
+  <text x="440" y="396" text-anchor="middle" class="dim">Or don't. I'm a README, not a cop.</text>
+  <text x="440" y="426" text-anchor="middle" class="dim" opacity="1">The highlighted entry will be booted automatically in 9s.<animate attributeName="opacity" values="1;0;0;0;0;0;0;0;0" keyTimes="0.0000;0.1111;0.2222;0.3333;0.4444;0.5556;0.6667;0.7778;0.8889" dur="9.9s" calcMode="discrete" repeatCount="indefinite"/></text>
+<text x="440" y="426" text-anchor="middle" class="dim" opacity="0">The highlighted entry will be booted automatically in 8s.<animate attributeName="opacity" values="0;1;0;0;0;0;0;0;0" keyTimes="0.0000;0.1111;0.2222;0.3333;0.4444;0.5556;0.6667;0.7778;0.8889" dur="9.9s" calcMode="discrete" repeatCount="indefinite"/></text>
+<text x="440" y="426" text-anchor="middle" class="dim" opacity="0">The highlighted entry will be booted automatically in 7s.<animate attributeName="opacity" values="0;0;1;0;0;0;0;0;0" keyTimes="0.0000;0.1111;0.2222;0.3333;0.4444;0.5556;0.6667;0.7778;0.8889" dur="9.9s" calcMode="discrete" repeatCount="indefinite"/></text>
+<text x="440" y="426" text-anchor="middle" class="dim" opacity="0">The highlighted entry will be booted automatically in 6s.<animate attributeName="opacity" values="0;0;0;1;0;0;0;0;0" keyTimes="0.0000;0.1111;0.2222;0.3333;0.4444;0.5556;0.6667;0.7778;0.8889" dur="9.9s" calcMode="discrete" repeatCount="indefinite"/></text>
+<text x="440" y="426" text-anchor="middle" class="dim" opacity="0">The highlighted entry will be booted automatically in 5s.<animate attributeName="opacity" values="0;0;0;0;1;0;0;0;0" keyTimes="0.0000;0.1111;0.2222;0.3333;0.4444;0.5556;0.6667;0.7778;0.8889" dur="9.9s" calcMode="discrete" repeatCount="indefinite"/></text>
+<text x="440" y="426" text-anchor="middle" class="dim" opacity="0">The highlighted entry will be booted automatically in 4s.<animate attributeName="opacity" values="0;0;0;0;0;1;0;0;0" keyTimes="0.0000;0.1111;0.2222;0.3333;0.4444;0.5556;0.6667;0.7778;0.8889" dur="9.9s" calcMode="discrete" repeatCount="indefinite"/></text>
+<text x="440" y="426" text-anchor="middle" class="dim" opacity="0">The highlighted entry will be booted automatically in 3s.<animate attributeName="opacity" values="0;0;0;0;0;0;1;0;0" keyTimes="0.0000;0.1111;0.2222;0.3333;0.4444;0.5556;0.6667;0.7778;0.8889" dur="9.9s" calcMode="discrete" repeatCount="indefinite"/></text>
+<text x="440" y="426" text-anchor="middle" class="dim" opacity="0">The highlighted entry will be booted automatically in 2s.<animate attributeName="opacity" values="0;0;0;0;0;0;0;1;0" keyTimes="0.0000;0.1111;0.2222;0.3333;0.4444;0.5556;0.6667;0.7778;0.8889" dur="9.9s" calcMode="discrete" repeatCount="indefinite"/></text>
+<text x="440" y="426" text-anchor="middle" class="dim" opacity="0">The highlighted entry will be booted automatically in 1s.<animate attributeName="opacity" values="0;0;0;0;0;0;0;0;1" keyTimes="0.0000;0.1111;0.2222;0.3333;0.4444;0.5556;0.6667;0.7778;0.8889" dur="9.9s" calcMode="discrete" repeatCount="indefinite"/></text>
+
+  <rect x="672" y="396" width="8" height="15" fill="#8B949E" class="cursor"/>
+</svg>
