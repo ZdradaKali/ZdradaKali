@@ -18,7 +18,7 @@
 
 <br>
 
-## `> whoami`
+<img src="./assets/headers/whoami.svg" width="100%" alt="> whoami" />
 
 ```powershell
 PS C:\Users\Kali> Get-Human ZdradaKali | Format-List
@@ -34,7 +34,7 @@ Status    : probably has 47 tabs open right now
 
 <br>
 
-## `> Get-Quest -Active`
+<img src="./assets/headers/quest-active.svg" width="100%" alt="> Get-Quest -Active" />
 
 ### 🧪 [StabilityMatrix: Pocket Edition](https://github.com/ZdradaKali/StabilityMatrix)
 
@@ -78,7 +78,7 @@ Scan a QR code, and your phone gets the keys to the forge: launch packages, watc
 
 <br>
 
-## `> Get-Quest -Completed`
+<img src="./assets/headers/quest-completed.svg" width="100%" alt="> Get-Quest -Completed" />
 
 <table>
 <tr>
@@ -99,7 +99,7 @@ Client & co-op setup, dedicated-server mod sync, crash diagnosis, Workshop resyn
 
 <br>
 
-## `> Get-Inventory`
+<img src="./assets/headers/inventory.svg" width="100%" alt="> Get-Inventory" />
 
 <div align="center">
 
@@ -140,7 +140,7 @@ Client & co-op setup, dedicated-server mod sync, crash diagnosis, Workshop resyn
 
 <br>
 
-## `> neofetch`
+<img src="./assets/headers/neofetch.svg" width="100%" alt="> neofetch" />
 
 <div align="center">
   <img src="./assets/neofetch.svg" width="100%" alt="Setup: Windows 11 Pro, Ryzen 9 9950X3D, RTX 5090 ASUS ROG Astral LC, 64 GB Corsair Dominator Titanium DDR5. Laptop: Bazzite/Fedora, i7-13700H, RTX 4060 Max-Q, 32 GB. Phone: Galaxy S25 Ultra." />
@@ -161,7 +161,7 @@ Client & co-op setup, dedicated-server mod sync, crash diagnosis, Workshop resyn
 
 </details>
 
-## `> Select-OS`
+<img src="./assets/headers/select-os.svg" width="100%" alt="> Select-OS" />
 
 <div align="center">
   <img src="./assets/os-boot.svg" width="100%" alt="Operating systems I've used: Windows 11 Pro (daily driver), macOS, Ubuntu, Debian, Arch Linux, Fedora / Bazzite (laptop), Kali Linux, Android (phone), iOS" />
@@ -169,7 +169,7 @@ Client & co-op setup, dedicated-server mod sync, crash diagnosis, Workshop resyn
 
 <br>
 
-## `> Get-Stats`
+<img src="./assets/headers/stats.svg" width="100%" alt="> Get-Stats" />
 
 <div align="center">
 
@@ -184,7 +184,7 @@ Client & co-op setup, dedicated-server mod sync, crash diagnosis, Workshop resyn
 
 <br>
 
-## `> Start-Snake`
+<img src="./assets/headers/snake.svg" width="100%" alt="> Start-Snake" />
 
 <div align="center">
 <picture>
