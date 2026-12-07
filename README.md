@@ -36,34 +36,47 @@ Status    : probably has 47 tabs open right now
 
 ## `> Get-Quest -Active`
 
-<table>
-<tr>
-<td width="62%" valign="top">
+### 🧪 [StabilityMatrix: Pocket Edition](https://github.com/ZdradaKali/StabilityMatrix)
 
-### 🧪 [StabilityMatrix — pocket edition](https://github.com/ZdradaKali/StabilityMatrix)
-
-My fork of [LykosAI/StabilityMatrix](https://github.com/LykosAI/StabilityMatrix), the multi-platform Stable Diffusion package manager, with one mission: **mobile connectivity**.
-
-The 5090 stays home and does the heavy lifting. The phone just gives orders.
+My fork of [LykosAI/StabilityMatrix](https://github.com/LykosAI/StabilityMatrix) that puts your whole Stable Diffusion setup in your pocket.
+Scan a QR code, and your phone gets the keys to the forge: launch packages, watch the console, generate with the full Inference toolkit, browse Civitai and dig through your gallery. All of it over LAN or Tailscale, while the desktop GPU does the actual sweating.
 
 ![Fork](https://img.shields.io/badge/fork%20of-LykosAI%2FStabilityMatrix-6E40C9?style=flat-square&logo=github&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Status](https://img.shields.io/badge/status-cooking%20🍳-F0A30A?style=flat-square)
+![Tailscale](https://img.shields.io/badge/works%20over-Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white)
+![Roadmap](https://img.shields.io/badge/roadmap-9%2F15%20done-F0A30A?style=flat-square)
 
-</td>
-<td width="38%" valign="top">
+#### 📍 Roadmap
 
-**Quest log**
+<details>
+<summary><b>✅ Done (9)</b></summary>
+<br>
 
-- [x] Fork it
-- [ ] Phone talks to desktop
-- [ ] Phone *controls* desktop
-- [ ] Generate from the couch
-- [ ] Touch grass (optional)
+- [x] Remote Access API built into SM (token auth)
+- [x] QR code pairing (LAN & Tailscale)
+- [x] Start/stop packages with live console
+- [x] Model manager: browse, delete, download from Civitai
+- [x] Image & video gallery, reload settings from an image
+- [x] Phone drives SM's Inference tabs, synced with the PC
+- [x] Anima / diffusion models support
+- [x] Model picker with thumbnails and type badges
+- [x] Inference modules: LoRA + trigger words, HiresFix, Face Detailer, Upscaler, NRS, Styles, size presets
 
-</td>
-</tr>
-</table>
+</details>
+
+**🚧 In progress**
+
+- [ ] ControlNet / IP-Adapter image input from the phone
+- [ ] Regional Prompt zones on mobile
+- [ ] Mobile UI polish
+
+**📅 Planned**
+
+- [ ] Native Android app (APK)
+- [ ] Notification when a generation finishes
+- [ ] Keep in sync with upstream Stability Matrix releases
+
+<br>
 
 ## `> Get-Quest -Completed`
 
@@ -111,15 +124,13 @@ Client & co-op setup, dedicated-server mod sync, crash diagnosis, Workshop resyn
 <td align="center">
 
 **🛠️ Editors & web tools**<br><br>
-<img src="https://skillicons.dev/icons?i=vscode,sublime,idea,wordpress&theme=dark" alt="VS Code, Sublime Text, IntelliJ IDEA, WordPress" /><br>
-<img src="https://img.shields.io/badge/Notepad++-90E59A?style=flat-square&logo=notepad%2B%2B&logoColor=black" alt="Notepad++" />
+<img src="https://skillicons.dev/icons?i=vscode,sublime,idea,wordpress&theme=dark" alt="VS Code, Sublime Text, IntelliJ IDEA, WordPress" />
 
 </td>
 <td align="center">
 
 **🎨 Creative tools**<br><br>
-<img src="https://skillicons.dev/icons?i=ps,pr,ae,figma&theme=dark" alt="Photoshop, Premiere Pro, After Effects, Figma" /><br>
-<img src="https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white" alt="Canva" />
+<img src="https://skillicons.dev/icons?i=ps,pr,ae,figma&theme=dark" alt="Photoshop, Premiere Pro, After Effects, Figma" />
 
 </td>
 </tr>
@@ -187,10 +198,10 @@ Client & co-op setup, dedicated-server mod sync, crash diagnosis, Workshop resyn
 
 <br>
 
-<p align="right">
+<div align="center">
   <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ">
-    <img alt="Do not click" src="https://img.shields.io/badge/Do%20not%20click-000000?style=for-the-badge&logo=facepunch&logoColor=white">
+    <img src="./assets/do-not-click.svg" width="420" alt="Do not click. Seriously." />
   </a>
-</p>
+</div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:F0A30A,100:6E40C9&height=110&section=footer&animation=fadeIn" alt="" />
