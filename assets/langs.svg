@@ -16,13 +16,15 @@
     <clipPath id="grow"><rect x="20" y="74" width="0" height="14">
       <animate attributeName="width" from="0" to="400" dur="1.2s" begin="0.3s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/></rect></clipPath></defs>
   <rect x="20" y="76" width="400" height="10" rx="5" fill="#30363D"/>
-  <g clip-path="url(#bar)"><g clip-path="url(#grow)"><rect x="20.00" y="76" width="235.31" height="10" fill="#f1e05a"/><rect x="254.81" y="76" width="103.51" height="10" fill="#C1F12E"/><rect x="357.81" y="76" width="45.78" height="10" fill="#3178c6"/><rect x="403.09" y="76" width="17.41" height="10" fill="#5391FE"/></g></g><g class="l" style="animation-delay:0.6s">
+  <g clip-path="url(#bar)"><g clip-path="url(#grow)"><rect x="20.00" y="76" width="209.13" height="10" fill="#f1e05a"/><rect x="228.63" y="76" width="99.32" height="10" fill="#5391FE"/><rect x="327.44" y="76" width="52.38" height="10" fill="#7355dd"/><rect x="379.32" y="76" width="40.73" height="10" fill="#3178c6"/><rect x="419.55" y="76" width="0.95" height="10" fill="#C1F12E"/></g></g><g class="l" style="animation-delay:0.6s">
       <rect x="20" y="108" width="11" height="11" rx="2" fill="#f1e05a"/>
-      <text x="40" y="118"><tspan class="v">JavaScript</tspan><tspan class="d"> 58.7%</tspan></text></g><g class="l" style="animation-delay:0.72s">
-      <rect x="230" y="108" width="11" height="11" rx="2" fill="#C1F12E"/>
-      <text x="250" y="118"><tspan class="v">Batchfile</tspan><tspan class="d"> 25.8%</tspan></text></g><g class="l" style="animation-delay:0.84s">
-      <rect x="20" y="138" width="11" height="11" rx="2" fill="#3178c6"/>
-      <text x="40" y="148"><tspan class="v">TypeScript</tspan><tspan class="d"> 11.3%</tspan></text></g><g class="l" style="animation-delay:0.96s">
-      <rect x="230" y="138" width="11" height="11" rx="2" fill="#5391FE"/>
-      <text x="250" y="148"><tspan class="v">PowerShell</tspan><tspan class="d"> 4.2%</tspan></text></g><text x="20" y="236" class="d l" style="font-size:11px;animation-delay:1.4s">// own repos only, forks excluded</text>
+      <text x="40" y="118"><tspan class="v">JavaScript</tspan><tspan class="d"> 52.2%</tspan></text></g><g class="l" style="animation-delay:0.72s">
+      <rect x="230" y="108" width="11" height="11" rx="2" fill="#5391FE"/>
+      <text x="250" y="118"><tspan class="v">PowerShell</tspan><tspan class="d"> 24.7%</tspan></text></g><g class="l" style="animation-delay:0.84s">
+      <rect x="20" y="138" width="11" height="11" rx="2" fill="#7355dd"/>
+      <text x="40" y="148"><tspan class="v">C#</tspan><tspan class="d"> 13.0%</tspan></text></g><g class="l" style="animation-delay:0.96s">
+      <rect x="230" y="138" width="11" height="11" rx="2" fill="#3178c6"/>
+      <text x="250" y="148"><tspan class="v">TypeScript</tspan><tspan class="d"> 10.1%</tspan></text></g><g class="l" style="animation-delay:1.08s">
+      <rect x="20" y="168" width="11" height="11" rx="2" fill="#C1F12E"/>
+      <text x="40" y="178"><tspan class="v">Batchfile</tspan><tspan class="d"> 0.1%</tspan></text></g><text x="20" y="236" class="d l" style="font-size:11px;animation-delay:1.4s">// own repos only, forks excluded</text>
 </svg>
